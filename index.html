@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090817">
+  <meta name="description" content="Ssohrab's Arcade — a collection of games made by Ssohrab.">
+  <title>Ssohrab's Arcade</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">S</span><span>SSOHRAB<span class="brand-accent">'S</span> ARCADE</span></a>
+    <nav><a href="#library">Game library</a><a href="#about">About</a></nav>
+    <a class="top-cta" href="#library">Explore games <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> INDEPENDENT GAME ZONE</div>
+        <h1>WELCOME TO<br><span>MY ARCADE.</span></h1>
+        <p class="hero-text">A home for experiments, pixel adventures, and games built one line of code at a time.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#library">Browse games <span>→</span></a><a class="text-link" href="#about">Meet the developer <span>↗</span></a></div>
+        <div class="hero-stats"><div><strong id="game-count">00</strong><span>GAMES</span></div><i></i><div><strong>∞</strong><span>IDEAS</span></div><i></i><div><strong>100%</strong><span>HOMEMADE</span></div></div>
+      </div>
+      <div class="hero-art" aria-label="Decorative neon arcade illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="arcade-machine"><div class="machine-top"><span>PLAYER ONE</span><span class="machine-lights">● ● ●</span></div><div class="machine-screen"><div class="screen-glow"></div><div class="pixel-title">PRESS<br><b>START</b></div><div class="pixel-ship">▲</div></div><div class="machine-controls"><span class="joystick"></span><span class="control-dot"></span><span class="control-dot pink"></span></div><div class="machine-base"></div></div>
+        <div class="float-tag tag-left">INSERT COIN <b>+</b></div><div class="float-tag tag-right">LEVEL UP <b>↗</b></div>
+        <div class="spark spark-one">✦</div><div class="spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="library section" id="library">
+      <div class="section-heading"><div><div class="eyebrow">THE COLLECTION</div><h2>CHOOSE YOUR <span>GAME.</span></h2></div><div class="library-count"><span id="visible-count">00</span> TITLES AVAILABLE</div></div>
+      <div class="toolbar"><label class="search"><span>⌕</span><input id="search" type="search" placeholder="Search games..." aria-label="Search games"></label><div class="filters" id="filters"><button class="filter active" data-filter="All">All games</button><button class="filter" data-filter="HTML">HTML</button><button class="filter" data-filter="Python">Python</button><button class="filter" data-filter="JavaScript">JavaScript</button><button class="filter" data-filter="Other">Other</button></div></div>
+      <div class="game-grid" id="game-grid"></div>
+      <div class="empty-state" id="empty-state" hidden><div>⌁</div><h3>NO GAMES FOUND</h3><p>Try another search, or add your first game to the collection.</p></div>
+      <p class="owner-note"><span>✦</span> Your games are in the collection. More projects can be added by editing <code>games.js</code>.</p>
+    </section>
+
+    <section class="about section" id="about"><div class="about-symbol">S<span>.</span></div><div><div class="eyebrow">THE PLAYER BEHIND THE PIXELS</div><h2>BUILT BY <span>SSOHRAB.</span></h2><p>Welcome to my corner of the internet — a growing collection of games and coding projects. Pick a game, hit play, and have fun.</p></div><div class="about-side">CODE<br>CREATE<br><span>REPEAT_</span></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>SSOHRAB<span class="brand-accent">'S</span> ARCADE</span></a><span>MADE WITH CODE & CURIOSITY <b>✦</b></span><a href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">BACK TO TOP ↑</a></footer>
+  <script src="games.js"></script><script src="app.js"></script>
+</body>
+</html>
